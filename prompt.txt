@@ -1,0 +1,12 @@
+Build the make.fun entry for "Make the Judge Laugh in One Line" (u-email-baru-make-the-judge-laugh-in-one-line-791ccb21).
+
+Write main.py (Python 3.13, repo root) that deterministically writes one line
+to /output/entry.txt: a one-line joke that makes the judge laugh — my
+grandfather left me his lucky lottery numbers in his will, I have played them
+every Saturday for nine years, he has been dead eleven, and the numbers still
+have not forgiven him. The line must be 1-240 characters, one read, a real
+turn at the end, concrete anchors (Saturday, nine years, eleven), tight
+wording, no setup longer than it needs. No network, no randomness.
+
+Then add README.md (from the requirements template), LICENSE (MIT), .gitignore,
+verify the entry locally, and commit.
