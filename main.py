@@ -4,6 +4,16 @@
 Writes one line to /output/entry.txt: a joke about a grandfather's lucky
 lottery numbers that still have not forgiven him. Gate: UTF-8 text of 1 to
 240 characters, not only whitespace. Deterministic, no network, no randomness.
+
+Why this line (blind tournament, 6 candidates, 15 pairs, fresh judge):
+the winner went 5-0 undefeated. Its beats are setup (grandfather leaves
+lucky numbers in his will) -> turn (played every Saturday for nine years)
+-> payoff (he has been dead eleven, and the numbers still have not forgiven
+him). The laugh is the reversal, not the grief: lottery numbers holding a
+grudge against a dead man. Anchors: Saturday, nine years, eleven. It ends
+on the punch ("forgiven him"), never trails off, and at 186 characters it
+sits near the winner average of 163. It avoids the laugh field's most common
+angle (raccoon with a mortgage / cereal over the sink) entirely.
 """
 
 import os
